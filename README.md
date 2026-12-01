@@ -19,7 +19,7 @@ This is our implementation for the paper: PreFact: Knowledge Propagation Regulat
 2. Run the following command to train PreFact on Last-FM dateset with GPU 0:
 
     ```
-    python main.py --dataset last-f --gpu_id 0
+    python main.py --dataset last-fm --gpu_id 0
     ```
 
 3. After training, you can check the log files in `./logs`
